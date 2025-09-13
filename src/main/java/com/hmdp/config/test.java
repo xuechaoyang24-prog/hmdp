@@ -17,7 +17,7 @@ public class test {
         }
         //输出返回数组
         for (int i = 0; i < index; i++) {
-            System.out.print(nums[i] + " ");
+            System.out.print(nums[i]);
         }
 
         return index;
